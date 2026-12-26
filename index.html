@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Javier Flores, QA Lead</title>
+<meta name="description" content="Javier Flores: QA Lead, Cypress Ambassador y formador. Automatización, rendimiento e IA aplicada a la calidad.">
+<link rel="canonical" href="https://javierfb83.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://javierfb83.github.io/">
+<meta property="og:title" content="Javier Flores, QA Lead">
+<meta property="og:description" content="QA Lead, Cypress Ambassador y formador. Automatización, rendimiento e IA aplicada a la calidad.">
+<meta property="og:image" content="https://javierfb83.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2300463c'/%3E%3Cpath d='M6 11h12q6 0 6 6v9' fill='none' stroke='%23e6f5c8' stroke-width='4'/%3E%3Ccircle cx='8' cy='11' r='4' fill='%2300463c' stroke='%23fff' stroke-width='2.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a1f1b);--ink:light-dark(#0c211d,#eaf4ef);--soft:light-dark(#48605a,#a9c2ba);--rule:light-dark(#cfdcd7,#264540);--tint:light-dark(#e6f5c8,#173c33);--deep:light-dark(#00463c,#c9ec8c);--bad:light-dark(#c93a25,#ff8a75);--code:light-dark(#f1f6f3,#06160f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px;scroll-behavior:smooth}
+[lang=es] [lang=en],[lang=en] [lang=es]{display:none}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Inter Tight",Inter,system-ui,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.6vw,52px);font-weight:700}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:700}
+h3{font-size:21px;font-weight:700;line-height:1.2}
+p{margin:0;max-width:66ch}
+a{color:inherit}
+:focus-visible{outline:3px solid #ff6f59;outline-offset:3px}
+.band{padding:clamp(44px,6vw,84px) max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+.lead{font-size:17px;color:var(--soft);margin-top:14px}
+#top{background:#00463c;color:#fff;padding-top:14px;padding-bottom:0}
+nav{display:flex;align-items:center;gap:4px 22px;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:500;font-size:15px;min-height:44px;display:flex;align-items:center}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+nav b{font:700 18px "Inter Tight",Inter,sans-serif;margin-right:auto}
+button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid currentColor;background:none;color:inherit;cursor:pointer}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,64px);align-items:center;padding:clamp(28px,4vw,56px) 0}
+.hero p{font-size:18px;color:#d5e8e1;margin-top:18px}
+#map{display:block;width:100%;height:470px}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #3c7469}
+.figs div{padding:22px 20px 28px 0}
+.figs .big{font-size:clamp(21px,2vw,25px);font-weight:700;color:#e6f5c8}
+.figs div>.big+span{font-size:15px;color:#d5e8e1}
+.tool{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:clamp(24px,4vw,56px);margin-top:32px}
+.ctl{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;margin-bottom:12px}
+.ctl label{font-weight:600}
+input[type=range]{flex:1 1 200px;height:44px;accent-color:var(--deep)}
+output{font:700 24px "Inter Tight",Inter,sans-serif;min-width:3.2em}
+.r{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 8.4em;gap:14px;align-items:center;padding:9px 0;border-top:1px solid var(--rule);font-size:15px}
+.r i{position:relative;height:18px;background:linear-gradient(var(--rule),var(--rule)) 50%/1px 100% no-repeat}
+.r i u{position:absolute;inset-block:0;background:var(--rule)}
+.r em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums;color:var(--soft)}
+.r.w em,.r.w b{color:var(--bad);font-weight:600}.r.w u{background:var(--bad)}
+.r.b em,.r.b b{color:var(--deep);font-weight:600}.r.b u{background:var(--deep)}
+.r b{font-weight:500}
+.c{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 5em;gap:14px;align-items:center;padding:12px 0;border-top:1px solid var(--rule)}.c u{display:block;height:28px;background:var(--rule)}.c.n u{background:var(--deep)}.c b{font:700 22px "Inter Tight",Inter,sans-serif;text-align:right}
+.msg{background:var(--tint);padding:24px;align-self:start}
+.msg ul{margin:12px 0 0;padding-left:18px}
+.note{font-size:14px;color:var(--soft);margin-top:14px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin:40px 0 0;padding:0;list-style:none}
+.steps li{border-top:4px solid var(--deep);padding-top:14px}
+.steps p{color:var(--soft);margin-top:6px;font-size:15px}
+.p{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,5fr);gap:10px 32px;padding:24px 0;border-top:1px solid var(--rule)}
+.p>p{color:var(--soft)}
+.p small{display:block;font-size:14px;color:var(--soft);margin-top:6px}
+#lead{background:var(--tint)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px clamp(28px,5vw,72px);margin-top:36px}
+.two p{margin-top:8px}
+.yr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:36px}
+.yr .big{font-size:34px;font-weight:700;color:var(--deep);padding-bottom:12px;border-bottom:4px solid var(--deep);margin-bottom:14px}
+.yr p{color:var(--soft);font-size:15px}
+pre{overflow-x:auto;background:var(--code);padding:20px;margin:14px 0 0;font:14px/1.6 ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--rule)}
+footer{background:#00463c;color:#fff}
+footer dl{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:10px 24px;margin:28px 0 0}
+dt{font-weight:600;color:#e6f5c8}dd{margin:0}
+.links{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:20px}.links a{min-height:44px;display:flex;align-items:center;font-weight:600}
+footer .note{color:#d5e8e1;margin-top:32px}
+@media(max-width:900px){.hero,.tool{grid-template-columns:minmax(0,1fr)}.p{grid-template-columns:minmax(0,1fr)}.steps,.yr,.figs{grid-template-columns:repeat(2,minmax(0,1fr))}#map{height:440px}}
+@media(max-width:600px){nav a{display:none}.two{grid-template-columns:minmax(0,1fr)}.r{grid-template-columns:minmax(0,1fr) auto;gap:4px 12px}.r i{grid-row:2;grid-column:1/-1}.c{grid-template-columns:minmax(0,1fr) auto;gap:4px 12px}.c div{grid-row:2;grid-column:1/-1}footer dl{grid-template-columns:minmax(0,1fr);gap:2px}dd{margin-bottom:12px}}
+@media(max-width:400px){.steps,.yr{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.p dt{color:var(--ink);font-size:14px}.p dl{margin:0;display:contents}.p dd{color:var(--soft)}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:32px 0 24px}
+.tabs [aria-pressed=true]{background:var(--deep);color:var(--bg);border-color:var(--deep)}
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}
+.flow li{border-top:8px solid var(--c);padding-top:14px;font-size:15px;color:var(--soft)}
+.flow b{display:block;font:700 19px/1.2 "Inter Tight",Inter,sans-serif;color:var(--ink);margin:6px 0}
+.flow em{font-style:normal;font-weight:600;font-size:14px;color:var(--ink)}
+.det{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;background:var(--tint);padding:24px;margin-top:32px}.det h3{font-size:17px}.det p{font-size:15px;margin-top:6px}
+.s{--c:light-dark(#7fa59b,#5d8579)}.a{--c:var(--deep)}.h{--c:#ff6f59}
+.when{font-weight:600;color:var(--deep)}.edu{margin:18px 0 0;padding:0;list-style:none}.edu li{padding:12px 0;border-top:1px solid var(--rule);color:var(--soft)}.edu b{color:var(--ink);font-weight:600}#teach{background:var(--tint)}@media(max-width:900px){.flow,.det{grid-template-columns:repeat(2,minmax(0,1fr))}.p{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.flow,.det{grid-template-columns:minmax(0,1fr)}.flow li{border-top:0;border-left:8px solid var(--c);padding:0 0 0 14px}}
+</style>
+</head>
+<body>
+<header id="top" class="band"><div class="in">
+<nav><b>Javier Flores</b><a href="#cv"><span lang="es">Trayectoria</span><span lang="en">Career</span></a><a href="#teach"><span lang="es">Formador</span><span lang="en">Teaching</span></a><a href="#ai"><span lang="es">IA</span><span lang="en">AI</span></a><a href="#work"><span lang="es">Proyectos</span><span lang="en">Projects</span></a><a href="#lead"><span lang="es">Como lead</span><span lang="en">As a lead</span></a><button id="lang" type="button">English</button></nav>
+<div class="hero"><div><h1><span lang="es">QA Lead: automatizo, mido y construyo con IA</span><span lang="en">QA Lead: I automate, measure and build with AI</span></h1>
+<p><span lang="es">Soy Cypress Ambassador y formador. Diseño sistemas de pruebas para producto web: interfaz, API y rendimiento. Uso agentes de IA para el trabajo repetitivo y pongo los controles para poder fiarme de lo que hacen.</span><span lang="en">I am a Cypress Ambassador and trainer. I design testing systems for web products: UI, API and performance. I use AI agents for the repetitive work, and I build the checks that let me trust what they do.</span></p><div class="links"></div></div>
+<svg id="map" role="img" aria-label="E2E, API, performance, AI"></svg></div>
+<div class="figs"><div><div class="big"><span lang="es">Automatización</span><span lang="en">Automation</span></div><span><span lang="es">Interfaz y API, integradas en CI</span><span lang="en">UI and API, running in CI</span></span></div><div><div class="big"><span lang="es">Rendimiento</span><span lang="en">Performance</span></div><span><span lang="es">Carga, tendencias y avisos</span><span lang="en">Load, trends and alerts</span></span></div><div><div class="big"><span lang="es">IA aplicada</span><span lang="en">Applied AI</span></div><span><span lang="es">Agentes que prueban, y pruebas para la IA</span><span lang="en">Agents that test, and tests for AI</span></span></div><div><div class="big"><span lang="es">Equipo y formación</span><span lang="en">Team and training</span></div><span><span lang="es">Lidero QA y enseño Cypress</span><span lang="en">I lead QA and teach Cypress</span></span></div></div></div></header>
+<main>
+<section id="cv" class="band"><div class="in"><h2 style="margin-bottom:32px"><span lang="es">Trayectoria</span><span lang="en">Career</span></h2><article class="p"><div class="when"><span lang="es">jul. 2025 – hoy</span><span lang="en">Jul 2025 – today</span></div><div><h3><span lang="es">QA Lead</span><span lang="en">QA Lead</span></h3><small>Plytix</small></div><p><span lang="es">Estrategia de calidad, criterios de revisión y adopción de la IA en el equipo, hasta llegar a flujos completos con agentes.</span><span lang="en">Quality strategy, review standards and AI adoption in the team, up to full agent flows.</span></p></article><article class="p"><div class="when"><span lang="es">may. 2024 – jun. 2025</span><span lang="en">May 2024 – Jun 2025</span></div><div><h3><span lang="es">QA Automation Lead</span><span lang="en">QA Automation Lead</span></h3><small>Plytix</small></div><p><span lang="es">Lideré la automatización de la aplicación web: cobertura E2E y de API, integraciones con comercio electrónico y avisos de resultados.</span><span lang="en">Led automation of the web application: E2E and API coverage, e-commerce integrations and result alerts.</span></p></article><article class="p"><div class="when"><span lang="es">ago. 2022 – may. 2024</span><span lang="en">Aug 2022 – May 2024</span></div><div><h3><span lang="es">QA Automation Engineer</span><span lang="en">QA Automation Engineer</span></h3><small>Plytix</small></div><p><span lang="es">Pruebas de carga y suites E2E con Cypress y Cucumber, integradas en CI.</span><span lang="en">Load tests and E2E suites with Cypress and Cucumber, running in CI.</span></p></article><article class="p"><div class="when"><span lang="es">jun. – jul. 2022</span><span lang="en">Jun – Jul 2022</span></div><div><h3><span lang="es">QA Analyst</span><span lang="en">QA Analyst</span></h3><small>Plytix</small></div><p><span lang="es">Pruebas de API con Postman y metodologías ágiles.</span><span lang="en">API testing with Postman and agile methodologies.</span></p></article><article class="p"><div class="when"><span lang="es">feb. 2021 – feb. 2024</span><span lang="en">Feb 2021 – Feb 2024</span></div><div><h3><span lang="es">QA Analyst, por cuenta propia</span><span lang="en">Freelance QA Analyst</span></h3><small>uTest</small></div><p><span lang="es">Pruebas manuales de aplicaciones web y móviles.</span><span lang="en">Manual testing of web and mobile applications.</span></p></article><article class="p"><div class="when"><span lang="es">Antes de QA</span><span lang="en">Before QA</span></div><div><h3><span lang="es">Gestión y control de calidad</span><span lang="en">Management and quality control</span></h3></div><p><span lang="es">Socio gerente de un negocio de hostelería, técnico de control de calidad en Gales y organización de eventos.</span><span lang="en">Managing partner of a hospitality business, quality control technician in Wales and event organisation.</span></p></article>
+<div class="two" style="margin-top:56px"><div><h2><span lang="es">Formación</span><span lang="en">Education</span></h2><ul class="edu"><li><b><span lang="es">Experto en QA, SocraTech</span><span lang="en">QA expert course, SocraTech</span></b><br><span lang="es">2022</span><span lang="en">2022</span></li><li><b><span lang="es">Programación web y JavaScript, HTL</span><span lang="en">Web programming and JavaScript, HTL</span></b><br><span lang="es">480 horas, 2022</span><span lang="en">480 hours, 2022</span></li><li><b><span lang="es">Máster en calidad, medio ambiente y prevención, Euroinnova</span><span lang="en">Master in quality, environment and safety management, Euroinnova</span></b><br><span lang="es">670 horas</span><span lang="en">670 hours</span></li><li><b><span lang="es">Grado en Ciencias Ambientales, Universidad de Málaga</span><span lang="en">Degree in Environmental Science, University of Málaga</span></b></li></ul></div>
+<div><h2><span lang="es">Certificación e idiomas</span><span lang="en">Certification and languages</span></h2><ul class="edu"><li><b><span lang="es">ISTQB Certified Tester, Foundation Level</span><span lang="en">ISTQB Certified Tester, Foundation Level</span></b><br><span lang="es">2026</span><span lang="en">2026</span></li><li><b><span lang="es">Formador de formadores, Euroinnova</span><span lang="en">Train the trainer, Euroinnova</span></b><br><span lang="es">380 horas, 2008</span><span lang="en">380 hours, 2008</span></li><li><b><span lang="es">Español</span><span lang="en">Spanish</span></b><br><span lang="es">Nativo</span><span lang="en">Native</span></li><li><b><span lang="es">Inglés</span><span lang="en">English</span></b><br><span lang="es">Competencia profesional completa</span><span lang="en">Full professional proficiency</span></li></ul></div></div></div></section>
+<section id="teach" class="band"><div class="in"><h2><span lang="es">Enseño lo que uso cada día</span><span lang="en">I teach what I use every day</span></h2>
+<div class="two">
+<div><h3>Cypress Ambassador</h3><p><span lang="es">Formo parte del programa oficial de Cypress desde 2026. Comparto con la comunidad código que funciona, no solo teoría.</span><span lang="en">I have been part of the official Cypress programme since 2026. I share working code with the community, not just theory.</span></p><p><a href="https://www.cypress.io/blog/cypress-ambassador-spotlight-javier-flores"><span lang="es">Entrevista en el blog de Cypress (en inglés)</span><span lang="en">Interview on the Cypress blog</span></a></p></div>
+<div><h3><span lang="es">Bootcamp de Cypress y Cucumber</span><span lang="en">Cypress and Cucumber bootcamp</span></h3><p><span lang="es">Curso online en directo, con ediciones en 2024, 2025 y 2026. El programa actual dura 36 horas: arquitectura de tests, API, IA y CI. Cada alumno termina con su propio repositorio.</span><span lang="en">Live online course, with editions in 2024, 2025 and 2026. The current programme runs for 36 hours: test architecture, API, AI and CI. Every student finishes with their own repository.</span></p></div>
+<div><h3><span lang="es">Código público del bootcamp</span><span lang="en">Public bootcamp code</span></h3><p><span lang="es">Page objects, Cucumber, API, accesibilidad y CI, además de agentes y skills de IA para escribir tests.</span><span lang="en">Page objects, Cucumber, API, accessibility and CI, plus AI agents and skills for writing tests.</span></p><p><a href="https://github.com/JavierFB83/cypress_bootcamp_2026"><span lang="es">Ver el repositorio</span><span lang="en">See the repository</span></a></p></div>
+<div><h3><span lang="es">Chuletas de QA</span><span lang="en">QA cheat sheets</span></h3><p><span lang="es">Guías rápidas de Cypress, HTML, CSS y Git para quien empieza en automatización.</span><span lang="en">Quick guides to Cypress, HTML, CSS and Git for people starting in automation.</span></p><p><a href="https://github.com/JavierFB83/QA-cheat-sheet"><span lang="es">Ver las chuletas</span><span lang="en">See the cheat sheets</span></a></p></div>
+</div></div></section>
+<section id="ai" class="band"><div class="in">
+<h2><span lang="es">La IA hace el trabajo repetitivo; una persona decide</span><span lang="en">AI does the repetitive work; a person decides</span></h2>
+<p class="lead"><span lang="es">Tres flujos que usamos en el día a día. Elige uno para ver qué hace un script, qué hace un agente y dónde interviene una persona.</span><span lang="en">Three flows we use day to day. Pick one to see what a script does, what an agent does and where a person steps in.</span></p>
+<div class="tabs" id="tabs"></div><ol class="flow" id="flow"></ol><div class="det" id="det" aria-live="polite"></div>
+<h2 style="margin-top:72px"><span lang="es">Las reglas que hacen fiable a un agente</span><span lang="en">The rules that make an agent reliable</span></h2><div class="two"><div><h3><span lang="es">Lo mecánico, en scripts</span><span lang="en">Mechanical work goes in scripts</span></h3><p><span lang="es">Ejecutar, comparar o buscar duplicados no necesita un modelo. Con scripts es más rápido, más barato y siempre igual.</span><span lang="en">Running, comparing or finding duplicates needs no model. Scripts are faster, cheaper and always behave the same.</span></p></div><div><h3><span lang="es">Quien revisa no lee a quien escribe</span><span lang="en">The reviewer never reads the author</span></h3><p><span lang="es">El agente revisor ve el requisito, el código y la evidencia, pero no el razonamiento del autor. Así no hereda sus errores.</span><span lang="en">The reviewing agent sees the requirement, the code and the evidence, but not the author’s reasoning. That way it does not inherit mistakes.</span></p></div><div><h3><span lang="es">Prohibido aprobar rebajando</span><span lang="en">No passing by lowering the bar</span></h3><p><span lang="es">Quitar una comprobación, forzar un clic o añadir una espera fija bloquea el cambio, aunque la prueba salga en verde.</span><span lang="en">Dropping an assertion, forcing a click or adding a fixed wait blocks the change, even if the test turns green.</span></p></div><div><h3><span lang="es">Toda conclusión lleva su prueba</span><span lang="en">Every conclusion carries evidence</span></h3><p><span lang="es">Un veredicto sin captura, log o ejecución que lo respalde no cuenta. Lo que decide una persona queda señalado.</span><span lang="en">A verdict with no screenshot, log or run behind it does not count. What a person must decide is flagged.</span></p></div></div>
+<h2 style="margin-top:72px"><span lang="es">De generar texto a repartir el trabajo</span><span lang="en">From generating text to dividing the work</span></h2><ol class="steps"><li><h3><span lang="es">Generar</span><span lang="en">Generate</span></h3><p><span lang="es">Un prototipo escribía tests a partir de casos manuales, usando solo pasos que ya existían.</span><span lang="en">A prototype wrote tests from manual cases, using only steps that already existed.</span></p></li><li><h3><span lang="es">Enseñar</span><span lang="en">Teach</span></h3><p><span lang="es">Las normas del equipo pasaron a ser instrucciones reutilizables para el agente, guardadas junto al código.</span><span lang="en">Team standards became reusable instructions for the agent, stored next to the code.</span></p></li><li><h3><span lang="es">Repartir</span><span lang="en">Divide</span></h3><p><span lang="es">Agentes con un papel concreto: uno analiza, otro construye y otro revisa por separado.</span><span lang="en">Agents with one role each: one analyses, one builds and another reviews separately.</span></p></li><li><h3><span lang="es">Controlar</span><span lang="en">Control</span></h3><p><span lang="es">Scripts que comprueban lo que dicen los agentes y puntos donde siempre decide una persona.</span><span lang="en">Scripts that check what the agents claim, and points where a person always decides.</span></p></li></ol>
+<h2 style="margin-top:72px"><span lang="es">También pruebo productos con IA</span><span lang="en">I also test AI products</span></h2>
+<p class="lead"><span lang="es">Un asistente es tan fiable como las herramientas que le das. Por eso pruebo los servidores MCP que lo conectan con el producto.</span><span lang="en">An assistant is only as reliable as the tools you give it. So I test the MCP servers that connect it to the product.</span></p><ol class="steps"><li><h3><span lang="es">Definición</span><span lang="en">Definition</span></h3><p><span lang="es">La descripción y los parámetros dicen lo que la herramienta hace de verdad.</span><span lang="en">The description and parameters match what the tool really does.</span></p></li><li><h3><span lang="es">Datos</span><span lang="en">Data</span></h3><p><span lang="es">Devuelve lo que hay, y una lista vacía cuando no hay nada.</span><span lang="en">It returns what exists, and an empty list when nothing does.</span></p></li><li><h3><span lang="es">Errores</span><span lang="en">Errors</span></h3><p><span lang="es">Rechaza lo inválido con un mensaje que el asistente puede entender.</span><span lang="en">It rejects invalid input with a message the assistant can understand.</span></p></li><li><h3><span lang="es">Ciclo completo</span><span lang="en">Full cycle</span></h3><p><span lang="es">Crear, modificar y borrar funciona en orden y no deja restos.</span><span lang="en">Create, update and delete work in order and leave nothing behind.</span></p></li></ol>
+</div></section>
+<section id="work" class="band" style="padding-top:0"><div class="in">
+<h2 style="margin-bottom:32px"><span lang="es">Problemas que he resuelto</span><span lang="en">Problems I have solved</span></h2><div id="list"></div>
+<h2 style="margin-top:72px"><span lang="es">Pagar solo por los tests que fallan</span><span lang="en">Paying only for the tests that fail</span></h2>
+<p class="lead"><span lang="es">Cypress Cloud ayuda a investigar un fallo, pero grabar ahí miles de tests en verde es gasto sin valor. Este sistema solo lo usa cuando hay algo que relanzar.</span><span lang="en">Cypress Cloud helps investigate a failure, but recording thousands of green tests there is cost without value. This system only uses it when there is something to rerun.</span></p>
+<ol class="steps"><li><h3><span lang="es">Reparte por duración</span><span lang="en">Splits by duration</span></h3><p><span lang="es">Cada nodo de CI recibe una carga parecida, según lo que tardó cada fichero la última vez.</span><span lang="en">Each CI node gets a similar load, based on how long each file took last time.</span></p></li><li><h3><span lang="es">Ejecuta sin la nube</span><span lang="en">Runs without the cloud</span></h3><p><span lang="es">La regresión completa corre en paralelo en nuestro CI, sin grabar nada en el servicio de pago.</span><span lang="en">The full regression runs in parallel on our own CI, with nothing recorded in the paid service.</span></p></li><li><h3><span lang="es">Extrae los fallos</span><span lang="en">Extracts the failures</span></h3><p><span lang="es">Un script lee los resultados y se queda solo con los escenarios fallidos.</span><span lang="en">A script reads the results and keeps only the failed scenarios.</span></p></li><li><h3><span lang="es">Relanza y graba solo eso</span><span lang="en">Reruns and records only those</span></h3><p><span lang="es">Los fallos se repiten en Cypress Cloud, con grabación para investigarlos. Si todo pasa, no se usa.</span><span lang="en">Failures are rerun in Cypress Cloud, recorded for investigation. If everything passes, it is not used.</span></p></li></ol>
+<div class="ctl" style="margin-top:36px"><label for="fr"><span lang="es">Tests que fallan</span><span lang="en">Tests that fail</span></label><input id="fr" type="range" min="0" max="20" value="4"><output id="fv" for="fr"></output></div>
+<div id="cost" aria-live="polite"></div>
+<p class="note"><span lang="es">Ejemplo con 1.000 tests por regresión, no son datos reales.</span><span lang="en">Example with 1,000 tests per regression, not real data.</span></p>
+<h2 style="margin-top:72px"><span lang="es">Pruébalo: ¿cuándo es peor un resultado?</span><span lang="en">Try it: when is a result worse?</span></h2>
+<p class="lead"><span lang="es">Así funciona el comparador de rendimiento. Con un umbral bajo, avisa por ruido; con uno alto, se le escapan problemas.</span><span lang="en">This is how the performance comparator works. A low threshold alerts on noise; a high one misses problems.</span></p>
+<div class="tool"><div><div class="ctl"><label for="th"><span lang="es">Umbral de aviso</span><span lang="en">Alert threshold</span></label><input id="th" type="range" min="2" max="40" value="10"><output id="tv" for="th"></output></div><div id="rows"></div><p class="note"><span lang="es">Datos inventados para la demo.</span><span lang="en">Made-up data for the demo.</span></p></div>
+<div class="msg" aria-live="polite"><h3><span lang="es">Resumen para el equipo</span><span lang="en">Summary for the team</span></h3><div id="sum"></div></div></div>
+</div></section>
+<section id="lead" class="band"><div class="in"><h2><span lang="es">Como lead, cuido que el resultado sea fiable</span><span lang="en">As a lead, I make sure results can be trusted</span></h2><div class="two"><div><h3><span lang="es">Una revisión con orden</span><span lang="en">Reviews in a fixed order</span></h3><p><span lang="es">Primero, si la prueba comprueba lo que pide el caso. Después, si reutiliza lo que ya existe. Los detalles menores no bloquean.</span><span lang="en">First, whether the test checks what the case asks for. Then, whether it reuses what already exists. Minor details do not block.</span></p></div><div><h3><span lang="es">Comprobar el valor real</span><span lang="en">Assert the real value</span></h3><p><span lang="es">Una prueba verde solo sirve si mira el dato que importa, no una señal indirecta de que la pantalla ha cargado.</span><span lang="en">A green test is only useful if it looks at the data that matters, not at an indirect sign that the screen loaded.</span></p></div><div><h3><span lang="es">Los fallos conocidos no se olvidan</span><span lang="en">Known failures are not forgotten</span></h3><p><span lang="es">Una prueba bloqueada por un bug se aparta con su motivo y vuelve a la suite cuando el arreglo está desplegado.</span><span lang="en">A test blocked by a bug is parked with its reason, and returns to the suite once the fix is deployed.</span></p></div><div><h3><span lang="es">Las reglas, por escrito</span><span lang="en">Rules in writing</span></h3><p><span lang="es">Los criterios del equipo viven junto al código. Los siguen igual las personas y los agentes.</span><span lang="en">Team standards live next to the code. People and agents follow the same ones.</span></p></div></div></div></section>
+
+<section id="code" class="band"><div class="in">
+<h2><span lang="es">Cómo escribo</span><span lang="en">How I write</span></h2>
+<p class="lead"><span lang="es">Ejemplos escritos para este portfolio, sin código de ninguna empresa.</span><span lang="en">Examples written for this portfolio, with no company code.</span></p>
+<div class="two">
+<div><h3><span lang="es">Un escenario que se lee como el caso</span><span lang="en">A scenario that reads like the case</span></h3>
+<pre tabindex="0"><code>@critical @regression
+Scenario: Edited value is kept after reload
+  Given a product "SKU-001" created by API
+  And I open the product "SKU-001"
+  When I set the attribute "Colour" to "Green"
+  And I save the product
+  And I reload the page
+  Then the attribute "Colour" shows "Green"</code></pre>
+<h3 style="margin-top:28px"><span lang="es">Instrucciones para un agente revisor</span><span lang="en">Instructions for a reviewing agent</span></h3>
+<pre tabindex="0"><code>Role: independent reviewer. Read-only.
+You get: requirement, final code, run evidence.
+You do not get: the author's notes.
+
+Block the change if:
+- an expected result is not asserted
+- an existing step already did the job
+- it fails when run twice
+
+Give file and line for every finding.</code></pre></div>
+<div><h3><span lang="es">Un control para lo que escribe un agente</span><span lang="en">A check on what an agent writes</span></h3>
+<pre tabindex="0"><code>WEAKENERS = {
+    "force: true": "hides a blocked click",
+    "cy.wait(": "fixed wait",
+    ".skip(": "skipped test",
+}
+
+def review(diff):
+    """Reasons to block a change, even if it is green."""
+    found, balance = [], 0
+    for line in diff.splitlines():
+        sign = {"+": 1, "-": -1}.get(line[:1], 0)
+        if "expect(" in line or ".should(" in line:
+            balance += sign
+        if sign == 1:
+            found += [why for bad, why in WEAKENERS.items()
+                      if bad in line]
+    if balance &lt; 0:
+        found.append("fewer assertions than before")
+    return found</code></pre></div>
+</div></div></section>
+</main>
+
+<footer class="band"><div class="in">
+<h2><span lang="es">Con qué trabajo</span><span lang="en">What I work with</span></h2>
+<dl>
+<dt>E2E</dt><dd>Cypress, Cucumber (Gherkin), TypeScript, Cypress Cloud</dd>
+<dt>API</dt><dd>Python, pytest, Postman, Newman</dd>
+<dt>Performance</dt><dd><span lang="es">JMeter, Locust, Python, análisis de red del navegador</span><span lang="en">JMeter, Locust, Python, browser network analysis</span></dd>
+<dt><span lang="es">Datos</span><span lang="en">Data</span></dt><dd>MySQL, MongoDB</dd>
+<dt>CI</dt><dd>GitLab CI, GitHub Actions, Docker, S3</dd>
+<dt><span lang="es">Gestión</span><span lang="en">Management</span></dt><dd>TestRail, Jira, Asana, Shortcut</dd>
+<dt><span lang="es">IA</span><span lang="en">AI</span></dt><dd><span lang="es">Claude Code (skills, subagentes), GitHub Copilot, API de OpenAI, embeddings, MCP, diseño de prompts</span><span lang="en">Claude Code (skills, subagents), GitHub Copilot, OpenAI API, embeddings, MCP, prompt design</span></dd>
+</dl>
+<div class="links"></div>
+<p class="note"><span lang="es">Portfolio personal. Los ejemplos y los datos de demostración son inventados.</span><span lang="en">Personal portfolio. Examples and demo data are made up.</span></p>
+</div></footer>
+
+<script>
+{
+// Rellena los que quieras mostrar; los vacíos no aparecen. / Fill in the ones to show; empty ones stay hidden.
+const LINKS={GitHub:'https://github.com/JavierFB83',LinkedIn:'https://www.linkedin.com/in/javier-flores-qa/',Email:'javifb1983@gmail.com'};
+
+const root=document.documentElement,$=i=>document.getElementById(i),t=(es,en)=>root.lang==='en'?en:es;
+const two=(es,en)=>`<span lang="es">${es}</span><span lang="en">${en}</span>`;
+
+const work=[
+['Rendimiento sin vigilancia','Unattended performance runs','Una batería larga exige estar pendiente, y un tiempo suelto no dice si el producto va a peor.','A long batch needs someone watching, and a single duration does not say whether the product is getting worse.','Un orquestador que encadena las pruebas, espera a cada bloque, compara cada caso con su última ejecución correcta y avisa. Si una prueba acaba sin resultados, cuenta como fallo.','An orchestrator that chains the tests, waits for each block, compares every case with its last good run and sends an alert. A run that ends without results counts as a failure.','Python, GitLab API, Slack'],
+['Estado del producto de un vistazo','Product status at a glance','Los resultados de un pipeline son difíciles de leer para quien no trabaja en QA.','Pipeline results are hard to read for anyone outside QA.','Una página que reúne los resultados E2E y de API por área, con histórico. Se genera sola en cada ejecución programada.','A page that gathers E2E and API results by area, with history. It builds itself on every scheduled run.','Python, JavaScript, CI, S3'],
+['Qué pide cada pantalla','What each screen requests','Una pantalla lenta no dice por qué lo es.','A slow screen does not tell you why.','Un recorrido automático que mide las llamadas de cada sección: cuántas son, cuánto tardan, cuánto pesan y cuáles se repiten.','An automated walkthrough that measures the calls of each section: how many, how long, how heavy and which ones repeat.','Cypress, TypeScript'],
+['Revisión de código con IA','AI-assisted code review','Revisar bien lleva tiempo, y es fácil que cada persona mire cosas distintas.','A good review takes time, and people easily end up looking at different things.','Un agente por cambio, todos con los mismos criterios. Dejan borradores que una persona edita y envía.','One agent per change, all with the same criteria. They leave drafts that a person edits and sends.','Claude Code, Python'],
+['De caso manual a test, con IA','From manual case to test, with AI','Un modelo sin contexto se inventa pasos que no existen en tu proyecto.','Without context, a model invents steps that do not exist in your project.','Un prototipo que busca con embeddings los tests más parecidos y se los da al modelo como únicos pasos permitidos. Lo que no puede cubrir, lo omite.','A prototype that uses embeddings to find the most similar tests and gives them to the model as the only steps allowed. What it cannot cover, it leaves out.','Python, OpenAI API, embeddings'],
+['Una suite E2E que crece sin romperse','An E2E suite that grows without breaking','Con muchas personas escribiendo, los pasos se duplican y los fallos intermitentes se multiplican.','With many people writing, steps get duplicated and flaky failures multiply.','Pasos reutilizables, page objects, datos preparados por API y ejecución en paralelo.','Reusable steps, page objects, data prepared through the API and parallel runs.','Cypress, Cucumber, TypeScript'],
+['Pruebas de carga en CI','Load tests in CI','Las operaciones masivas son las primeras en sufrir cuando crecen los datos.','Bulk operations are the first to suffer when data grows.','Importaciones, exportaciones y ediciones masivas con un tiempo máximo por escenario y limpieza de datos.','Imports, exports and bulk edits with a time limit per scenario and data clean-up.','Python, GitLab CI']];
+$('list').innerHTML=work.map(p=>`<article class="p"><div><h3>${two(p[0],p[1])}</h3><small>${p[6]}</small></div><div><dt>${two('Problema','Problem')}</dt><dd>${two(p[2],p[3])}</dd></div><div><dt>${two('Solución','Solution')}</dt><dd>${two(p[4],p[5])}</dd></div></article>`.replace(/<(\/?)d[td]>/g,(m,c)=>m.includes('t')?`<${c}b>`:`<${c}p>`)).join('');
+
+const kinds={s:['Script','Script'],a:['Agente','Agent'],h:['Persona','Person']};
+const flows=[
+[['Crear un test','Create a test'],[
+['s','Prepara el caso','Prepares the case','Limpia los pasos y busca duplicados y código que reutilizar.','Cleans the steps and looks for duplicates and reusable code.'],
+['a','Decide','Decides','Crear, actualizar, fusionar u omitir, con el motivo por escrito.','Create, update, merge or skip, with a written reason.'],
+['a','Construye','Builds','Prepara los datos y escribe el escenario.','Prepares the data and writes the scenario.'],
+['s','Ejecuta','Runs','Lanza la prueba en los entornos y guarda la evidencia.','Runs the test in the environments and keeps the evidence.'],
+['a','Revisa','Reviews','Otro agente juzga el resultado sin ver las notas del autor.','Another agent judges the result without the author’s notes.'],
+['h','Aprueba','Approves','Lee la propuesta final y decide si entra.','Reads the final proposal and decides whether it goes in.']]],
+[['Investigar una regresión','Investigate a regression'],[
+['s','Agrupa los fallos','Groups the failures','Junta los que comparten error y repite solo los que aportan algo.','Clusters shared errors and reruns only what adds evidence.'],
+['a','Busca la causa','Finds the cause','Separa bug, problema de entorno, prueba obsoleta o fallo intermitente.','Tells apart bug, environment problem, outdated test or flaky failure.'],
+['a','Corrige','Fixes','Solo lo que es culpa de la prueba. Un bug no se tapa.','Only what is the test’s fault. A bug is never hidden.'],
+['a','Revisa','Reviews','Bloquea el arreglo si rebaja lo que se comprueba.','Blocks the fix if it weakens what is checked.'],
+['s','Verifica y avisa','Verifies and reports','Repite las pruebas sobre el cambio final e informa al equipo.','Reruns the tests on the final change and tells the team.'],
+['h','Decide','Decides','Prioriza los bugs y aprueba los arreglos.','Prioritises the bugs and approves the fixes.']]],
+[['Revisar código','Review code'],[
+['s','Filtra la cola','Filters the queue','Aparta lo ya aprobado y lo que no ha cambiado.','Sets aside what is approved or unchanged.'],
+['a','Compara con el caso','Compares with the case','¿La prueba comprueba lo que se pidió?','Does the test check what was asked?'],
+['a','Busca reutilización','Looks for reuse','¿Ya existía un paso o una función para esto?','Was there already a step or function for this?'],
+['h','Elige','Chooses','Descarta o edita los comentarios propuestos.','Drops or edits the proposed comments.'],
+['s','Guarda borradores','Saves drafts','Los deja en la revisión sin avisar a nadie.','Leaves them in the review without notifying anyone.'],
+['h','Envía','Sends','Lee el conjunto y lo publica con su nombre.','Reads it all and publishes it under their own name.']]]];
+const heads=[['Qué entra','What goes in'],['Cómo trabaja','How it works'],['Si algo falla','If something fails'],['Qué sale','What comes out']];
+const details=[
+[['Una tarea con sus casos de prueba. Se procesan todos juntos, no uno a uno.','A task with its test cases. All are processed together, not one by one.'],
+['Cada caso tiene su propia copia aislada del repositorio, para que uno no rompa a otro.','Each case has its own isolated copy of the repository, so one cannot break another.'],
+['El constructor lee el fallo real y corrige. Si la causa es un bug, el test queda aparcado y enlazado a él.','The builder reads the real failure and fixes it. If the cause is a bug, the test is parked and linked to it.'],
+['Una sola merge request con los tests, la evidencia y una lista de lo que debe mirar una persona.','A single merge request with the tests, the evidence and a list of what a person should look at.']],
+[['El enlace a una ejecución de la regresión con fallos.','The link to a regression run with failures.'],
+['Va de la evidencia más barata a la más cara: primero el error guardado, después repetir el test y, por último, abrir el navegador.','It goes from the cheapest evidence to the most expensive: the saved error first, then rerunning the test, and finally opening the browser.'],
+['Las dudas se preguntan sin parar el resto. Un arreglo rechazado dos veces se queda fuera, y el informe lo dice.','Questions are asked without stopping the rest. A fix rejected twice is left out, and the report says so.'],
+['Un aviso en cuanto aparece un bug, y dos merge requests: primero lo urgente y después los tests inestables.','An alert as soon as a bug appears, and two merge requests: urgent fixes first, flaky tests later.']],
+[['Uno o varios cambios, o la cola completa de los pendientes.','One or several changes, or the whole pending queue.'],
+['Un agente por cambio, en paralelo. Compara el test con su caso y busca código que ya hiciera lo mismo.','One agent per change, in parallel. It compares the test with its case and looks for code that already did the same.'],
+['Si el autor corrige, se vuelve a revisar. Lo que no ha cambiado no se revisa dos veces.','If the author makes changes, it is reviewed again. What has not changed is never reviewed twice.'],
+['Comentarios en borrador, con sugerencias listas para aplicar. Nadie los ve hasta que una persona los envía.','Draft comments, with suggestions ready to apply. Nobody sees them until a person sends them.']]];
+let cur=0;
+$('tabs').innerHTML=flows.map((f,i)=>`<button type="button" data-i="${i}">${two(...f[0])}</button>`).join('');
+function flow(){
+ document.querySelectorAll('#tabs button').forEach((b,i)=>b.setAttribute('aria-pressed',i===cur));
+ $('flow').innerHTML=flows[cur][1].map(x=>`<li class="${x[0]}"><em>${two(...kinds[x[0]])}</em><b>${two(x[1],x[2])}</b>${two(x[3],x[4])}</li>`).join('');
+ $('det').innerHTML=details[cur].map((d,i)=>`<div><h3>${two(...heads[i])}</h3><p>${two(...d)}</p></div>`).join('');
+}
+$('tabs').onclick=e=>{const b=e.target.closest('button');if(b){cur=+b.dataset.i;flow()}};
+flow();
+
+const cases=[['Importación pequeña','Small import',40,41],['Importación grande','Large import',620,770],['Importar imágenes','Image import',150,140],['Edición masiva','Bulk edit',94,109],['Sincronización','Sync',128,97],['Exportar CSV','CSV export',200,204],['Exportar PDF','PDF export',300,279]];
+const secs=n=>n.toLocaleString(t('es-ES','en-GB'))+'\u00a0s';
+function perf(){
+ const th=+$('th').value,out={w:[],b:[]};
+ $('tv').textContent='±'+th+t('\u00a0%','%');
+ $('rows').innerHTML=cases.map(([es,en,a,b])=>{
+  const n=t(es,en);
+  const d=(b-a)/a*100,k=d>th?'w':d<-th?'b':'',s=(d>0?'+':'−')+Math.abs(d).toLocaleString(t('es-ES','en-GB'),{minimumFractionDigits:1,maximumFractionDigits:1})+t('\u00a0%','%');
+  if(k)out[k].push(`${n}: ${secs(a)} → ${secs(b)} (${s})`);
+  const w=Math.min(Math.abs(d)/30*50,50);
+  return `<div class="r ${k}"><b>${n}</b><i><u style="width:${w}%;${d>0?'left':'right'}:50%"></u></i><em>${s} ${k==='w'?t('peor','worse'):k==='b'?t('mejor','better'):t('igual','same')}</em></div>`}).join('');
+ const ul=(h,l)=>l.length?`<p style="margin-top:14px"><b>${h}</b></p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul>`:'';
+ $('sum').innerHTML=ul(t('Peor','Worse'),out.w)+ul(t('Mejor','Better'),out.b)||`<p style="margin-top:14px">${t('Ningún cambio supera el umbral.','No change above the threshold.')}</p>`;
+}
+
+function cost(){
+ const f=+$('fr').value,n=f*10,num=x=>x.toLocaleString(t('es-ES','en-GB'),{useGrouping:'always'});
+ $('fv').textContent=f+t('\u00a0%','%');
+ $('cost').innerHTML=[['',t('Grabando todo','Recording everything'),1000],['n',t('Grabando solo el relanzamiento','Recording only the rerun'),n]].map(([c,l,v])=>`<div class="c ${c}"><span>${l}</span><div><u style="width:${v/10}%"></u></div><b>${num(v)}</b></div>`).join('')+`<p style="margin-top:12px">${n?t(`Se graban ${num(1000-n)} resultados menos en cada regresión.`,`${num(1000-n)} fewer results recorded in every regression.`):t('Todo en verde: no se graba nada.','All green: nothing is recorded.')}</p>`;
+}
+
+function map(){
+ const s=$('map'),W=s.clientWidth,H=s.clientHeight;if(!W)return;
+ const L=[
+ ['E2E','#e6f5c8',[t('Smoke','Smoke'),t('Regresión|en paralelo','Parallel|regression'),t('Repetición|de fallos','Rerun of|failures')]],
+ ['API','#ff6f59',['Smoke',t('Regresión','Regression'),t('Contratos','Contracts')]],
+ ['Performance','#6fd3bd',[t('Carga','Load'),t('Comparación','Comparison'),t('Aviso','Alert')]],
+ [t('IA','AI'),'#ffffff',[t('Analiza','Analyses'),t('Construye','Builds'),t('Revisa','Reviews')]]];
+ const R=W-14,gap=13,top=34,step=(H-104)/4,end=H-46,x0=9,span=(R-gap*3-46-x0)/2.45;
+ let o='';
+ L.forEach(([n,c,st],i)=>{
+  const y=top+i*step,x=R-i*gap,r=18;
+  o+=`<path d="M${x0} ${y}H${x-r}Q${x} ${y} ${x} ${y+r}V${end}" fill="none" stroke="${c}" stroke-width="8" stroke-linecap="round"/><text x="0" y="${y-15}" fill="${c}" font-size="17" font-weight="700" font-family="Inter Tight,Inter,sans-serif">${n}</text>`;
+  st.forEach((l,j)=>{const cx=x0+j*span;
+   o+=`<circle cx="${cx}" cy="${y}" r="8" fill="#00463c" stroke="#fff" stroke-width="3.5"/>`+l.split('|').map((w,k)=>`<text x="${j?cx-8:0}" y="${y+28+k*17}" fill="#fff" font-size="${W<420?13:14}">${w}</text>`).join('')});
+ });
+ o+=`<rect x="${R-gap*3-13}" y="${end-14}" width="${gap*3+26}" height="28" rx="14" fill="#00463c" stroke="#fff" stroke-width="4"/><text x="${R-gap*3-26}" y="${end+6}" text-anchor="end" fill="#fff" font-size="18" font-weight="700" font-family="Inter Tight,Inter,sans-serif">${t('Una persona decide','A person decides')}</text>`;
+ s.innerHTML=o;
+}
+
+function setLang(l){root.lang=l;$('lang').textContent=l==='es'?'English':'Español';$('lang').lang=l==='es'?'en-GB':'es-ES';perf();cost();map()}
+let saved;try{saved=localStorage.getItem('lang')}catch{}
+$('lang').onclick=()=>{const l=root.lang==='es'?'en':'es';try{localStorage.setItem('lang',l)}catch{}setLang(l)};
+$('th').oninput=perf;$('fr').oninput=cost;
+const lk=Object.entries(LINKS).filter(x=>x[1]).map(([k,v])=>k==='Email'?`<a href="mailto:${v}">${v}</a>`:`<a href="${v}">${k}</a>`).join('');
+document.querySelectorAll('.links').forEach(e=>e.innerHTML=lk);
+setLang(saved||(/^(es|ca|gl|eu)/.test(navigator.language)?'es':'en'));
+const ro=new ResizeObserver(map);ro.observe($('map'));
+}
+</script>
+</body>
+</html>
